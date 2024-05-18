@@ -1,0 +1,3 @@
+This is a unique card observation application. After entering the start interface, you can freely choose different levels to start the challenge. Each level corresponds to a specific number of images and different countdown settings. After the challenge starts, you will see a card pattern, and your task is to accurately find the one that is exactly the same as this card pattern from numerous patterns within the specified time. But please remember, you can only click once during the countdown period! Come and give it a try, see how many points you can get, challenge your observation limit, and improve your observation ability in fun.
+
+# **Email:accardsioierwis@mail.com**
